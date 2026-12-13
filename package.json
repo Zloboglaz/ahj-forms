@@ -1,0 +1,32 @@
+{
+  "name": "ahj-forms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный проект Нетологии по работе с HTML-формами",
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "test": "jest --runInBand",
+    "lint": "eslint ."
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  },
+  "devDependencies": {
+    "@eslint/js": "10",
+    "css-loader": "7",
+    "eslint": "10",
+    "globals": "16",
+    "html-webpack-plugin": "5",
+    "jest": "30",
+    "jest-environment-jsdom": "30",
+    "mini-css-extract-plugin": "2",
+    "webpack": "5",
+    "webpack-cli": "6",
+    "webpack-dev-server": "5"
+  }
+}
